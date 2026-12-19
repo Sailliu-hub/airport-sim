@@ -4,6 +4,14 @@
 
 这是一个 Windows 桌面小工具。打开后是一张地图，可以搜索地点或输入经纬度，在地图上放置机巢，调整每个机巢的名称、颜色、图标和半径，再把结果保存成方案，或导出到桌面。
 
+## 界面
+
+![打开方案后的地图、机巢和设置](docs/plan.png)
+
+![打开禁飞区后的示意](docs/flyzones.png)
+
+![卫星底图](docs/satellite.png)
+
 ## 下载
 
 在 [Releases](https://github.com/Sailliu-hub/airport-sim/releases/tag/v1.0.0) 下载 `AirportSim-Setup.exe`，双击安装。
