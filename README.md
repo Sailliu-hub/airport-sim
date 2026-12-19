@@ -8,8 +8,6 @@
 
 ![打开方案后的地图、机巢和设置](docs/plan.png)
 
-![打开禁飞区后的示意](docs/flyzones.png)
-
 ![卫星底图](docs/satellite.png)
 
 ## 下载
