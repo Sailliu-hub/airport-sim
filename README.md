@@ -86,11 +86,11 @@
 
 打开「设置 → 应用」，找到「机巢模拟部署」，选择卸载。
 
-## 在线试用
+## 网页版
 
-不用安装，打开浏览器就能试用：[机巢模拟部署试用版](https://sailliu-hub.github.io/airport-sim/)。
+网页版可以部署在官网。打开页面即可布置机巢并下载部署图。方案保存在这台浏览器里，图片下载到本机。
 
-试用版的方案保存在这台浏览器里，图片下载到本机。需要保存到桌面、反复打开同一批方案时，用 [Windows 安装版](https://github.com/Sailliu-hub/airport-sim/releases/latest)。
+Windows 安装版在 [Releases](https://github.com/Sailliu-hub/airport-sim/releases/latest)。
 
 ## 许可
 
